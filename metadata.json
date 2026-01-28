@@ -1,0 +1,7 @@
+{
+  "name": "TSK AI Creative Studio",
+  "description": "A lightweight, all-in-one AI app for creators to generate, edit, and share images with text-to-image, filters, stickers, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
